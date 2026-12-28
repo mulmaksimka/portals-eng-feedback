@@ -1,0 +1,45 @@
+﻿name: Отзыв о Portals ENG
+description: Сообщите об ошибке, идее или опечатке в приложении
+title: "[Отзыв] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за отзыв! Не указывайте личные данные (имя, телефон, e-mail, адрес), если не хотите их публиковать.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Тип обращения
+      options:
+        - Ошибка в приложении
+        - Идея улучшения
+        - Опечатка в переводе или задании
+        - Вопрос по прогрессу или облаку
+        - Другое
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения
+      description: Например, 0.19.78+111 (видно в Настройках → О приложении)
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Что произошло или что хотелось бы улучшить?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения (для ошибки)
+      description: Мир, уровень, механика, что нажали и что ожидали увидеть
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Приватность
+      options:
+        - label: Я не указываю в отзыве личные данные, которые не хочу публиковать
+          required: true
